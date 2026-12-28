@@ -113,4 +113,3 @@ scripts/       Local development setup
 ## Security
 
 Use dedicated development credentials for local work. Do not commit `.env` files, GitHub App private keys, webhook secrets, or real user data. The Compose setup is intended for local development; configure authentication and network protections before exposing services.
-
